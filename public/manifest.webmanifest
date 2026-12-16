@@ -1,0 +1,22 @@
+{
+  "name": "Gerações — Gestão de discipulado",
+  "short_name": "Gerações",
+  "description": "Gestão de gerações, células e discípulos no modelo G12.",
+  "id": "/",
+  "start_url": "/painel",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f8f5",
+  "theme_color": "#10271d",
+  "lang": "pt-BR",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Discípulos", "url": "/discipulos", "icons": [{ "src": "/icons/icon.svg", "sizes": "any" }] },
+    { "name": "Árvore de liderança", "url": "/arvore", "icons": [{ "src": "/icons/icon.svg", "sizes": "any" }] }
+  ]
+}

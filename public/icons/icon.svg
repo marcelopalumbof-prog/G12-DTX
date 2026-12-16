@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Gerações">
+  <rect width="512" height="512" rx="112" fill="#10271d"/>
+  <path d="M256 96c12 74 58 120 132 132-74 12-120 58-132 132-12-74-58-120-132-132 74-12 120-58 132-132Z" fill="#6fd39b"/>
+  <circle cx="256" cy="228" r="38" fill="#f6f8f5"/>
+  <path d="M178 374c18-46 44-70 78-70s60 24 78 70" fill="none" stroke="#f6f8f5" stroke-width="28" stroke-linecap="round"/>
+</svg>
